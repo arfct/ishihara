@@ -2,7 +2,7 @@
 title: Ishihara
 date: 2025-04
 status: released
-category: system
+category: font
 tags: [design]
 url: https://github.com/arfct/ishihara
 links:
